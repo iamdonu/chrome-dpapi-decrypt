@@ -42,7 +42,6 @@ Feed the AES key + blob into AES-256-GCM. There’s a small helper script in thi
 Things worth knowing :
 - The master key is bound to the specific SID + password. You need both.
 - The `Preferred` file in the Protect folder just points to the current master key GUID.
-- This process stops at clear-text passwords. Encrypted containers are a separate problem.
 - Works on modern Chrome/Edge (v10 / AES-GCM). Older pure-DPAPI blobs use a different path.
 
 Files :
